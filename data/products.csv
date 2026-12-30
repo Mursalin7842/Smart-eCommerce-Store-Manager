@@ -1,0 +1,51 @@
+product_id,name,category,price,stock_qty,color,tags,description
+P101,StrideMax Running Shoe,Footwear,4500,32,Black,"running,sports,breathable",Lightweight mesh running shoes engineered with responsive foam cushioning for daily road runs.
+P102,StrideMax Running Shoe,Footwear,4700,18,Navy Blue,"running,sports,breathable",Lightweight mesh running shoes engineered with responsive foam cushioning for daily road runs.
+P103,StrideMax Running Shoe,Footwear,4600,0,Crimson Red,"running,sports,limited",Lightweight mesh running shoes engineered with responsive foam cushioning for daily road runs.
+P104,UrbanFlex Canvas Sneaker,Footwear,2200,45,White,"casual,everyday,canvas",Classic low-top canvas sneakers with a vulcanized rubber sole for effortless street style.
+P105,UrbanFlex Canvas Sneaker,Footwear,2300,3,Olive Green,"casual,everyday,canvas",Classic low-top canvas sneakers with a vulcanized rubber sole for effortless street style.
+P106,LeatherCraft Penny Loafer,Footwear,6500,14,Dark Brown,"formal,leather,office",Hand-stitched genuine leather loafers offering timeless polish and cushioned arch support.
+P107,LeatherCraft Penny Loafer,Footwear,6800,0,Black,"formal,leather,office",Hand-stitched genuine leather loafers offering timeless polish and cushioned arch support.
+P108,CloudStep Slide Sandal,Footwear,950,60,Beige,"summer,casual,waterproof",Ultra-soft EVA slide sandals designed for quick-drying comfort at home or the beach.
+P109,TrailBlazer Hiking Boot,Footwear,8900,4,Tan,"outdoor,hiking,durable",Water-resistant suede hiking boots built with high-traction lugs for rugged mountain terrain.
+P110,AeroSound Wireless Earbuds,Electronics,3200,50,Matte Black,"audio,bluetooth,wireless",Compact true wireless earbuds featuring active noise cancellation and 24-hour battery life.
+P111,AeroSound Wireless Earbuds,Electronics,3400,22,Pearl White,"audio,bluetooth,wireless",Compact true wireless earbuds featuring active noise cancellation and 24-hour battery life.
+P112,PulseFit Smart Watch,Electronics,7500,15,Graphite,"wearable,fitness,smart","AMOLED fitness smartwatch with heart-rate tracking, GPS, and seven-day battery endurance."
+P113,PulseFit Smart Watch,Electronics,7800,2,Rose Gold,"wearable,fitness,smart","AMOLED fitness smartwatch with heart-rate tracking, GPS, and seven-day battery endurance."
+P114,VoltCore 20000mAh Power Bank,Electronics,2800,40,Slate Grey,"charging,portable,travel",High-capacity fast-charging power bank with dual USB-C ports for phones and tablets.
+P115,Lumina 27-Inch IPS Monitor,Electronics,24500,0,Black,"display,office,gaming",Full HD frameless IPS monitor delivering crisp color accuracy and a smooth 100Hz refresh rate.
+P116,ProType Mechanical Keyboard,Electronics,5400,19,Charcoal,"keyboard,gaming,rgb",Tactile hot-swappable mechanical keyboard with customizable RGB backlighting and aluminum frame.
+P117,CinemaBar Mini Soundbar,Electronics,12500,8,Black,"audio,home-theater,bluetooth",Compact Dolby-tuned soundbar that elevates television dialogue and delivers punchy bass.
+P118,ZenBook Air Tablet 11,Electronics,58000,0,Silver,"tablet,productivity,premium",Sleek 11-inch aluminum tablet with a vivid Retina-class display and stylus support.
+P119,Nordic Ceramic Table Lamp,Home,3100,16,Off-White,"lighting,decor,minimalist",Textured stoneware table lamp topped with a linen drum shade for warm ambient lighting.
+P120,Nordic Ceramic Table Lamp,Home,3300,3,Terracotta,"lighting,decor,minimalist",Textured stoneware table lamp topped with a linen drum shade for warm ambient lighting.
+P121,PureBrew French Press,Home,1650,38,Clear,"kitchen,coffee,glass",Borosilicate glass French press with a fine stainless-steel mesh filter for rich morning coffee.
+P122,VelvetDream Throw Blanket,Home,2100,27,Sage Green,"bedding,cozy,decor",Plush microfiber throw blanket that adds soft warmth and subtle texture to sofas or beds.
+P123,VelvetDream Throw Blanket,Home,2100,0,Mustard Yellow,"bedding,cozy,decor",Plush microfiber throw blanket that adds soft warmth and subtle texture to sofas or beds.
+P124,AromaMist Ultrasonic Diffuser,Home,2400,21,Wood Grain,"wellness,decor,aromatherapy",Whisper-quiet essential oil diffuser with adjustable LED mood light and auto shut-off.
+P125,ChefEdge 6-Piece Knife Set,Home,4900,11,Silver,"kitchen,cooking,stainless",High-carbon stainless steel kitchen knife set housed in a sleek acacia wood counter block.
+P126,ErgoLift Mesh Office Chair,Home,18500,5,Black,"furniture,office,ergonomic","Breathable mesh task chair with adjustable lumbar support, armrests, and smooth tilt lock."
+P127,HydraGlow Vitamin C Serum,Beauty,1450,64,Amber,"skincare,brightening,vegan","Lightweight antioxidant serum formulated with 15% Vitamin C to brighten dull, uneven skin."
+P128,VelvetMatte Liquid Lipstick,Beauty,650,80,Berry Rose,"makeup,lips,long-wear",Smudge-proof matte liquid lipstick enriched with shea butter for comfortable all-day color.
+P129,VelvetMatte Liquid Lipstick,Beauty,650,4,Nude Peach,"makeup,lips,long-wear",Smudge-proof matte liquid lipstick enriched with shea butter for comfortable all-day color.
+P130,AquaShield SPF 50 Sunscreen,Beauty,1100,52,White,"skincare,sun-care,hydrating",Fast-absorbing broad-spectrum gel sunscreen that protects skin without leaving a white cast.
+P131,SilkRepair Argan Hair Mask,Beauty,1350,0,Gold,"haircare,repair,nourishing",Deep conditioning hair mask infused with pure Moroccan argan oil to restore dry strands.
+P132,Botanica Rosewater Facial Mist,Beauty,480,90,Pink,"skincare,toner,refreshing",Soothing organic rosewater mist that hydrates and revives tired skin throughout the day.
+P133,CharcoalDetox Clay Cleanser,Beauty,850,33,Charcoal,"skincare,cleanser,oil-control",Purifying facial wash blended with activated charcoal to draw out impurities and excess oil.
+P134,NoirEssence Eau de Parfum,Beauty,5200,9,Black,"fragrance,luxury,unisex",Long-lasting woody amber fragrance balancing crisp bergamot top notes with warm cedarwood.
+P135,BreezeCotton Oxford Shirt,Clothing,1850,42,Sky Blue,"menswear,casual,cotton",Tailored 100% cotton Oxford button-down shirt suitable for both office hours and weekends.
+P136,BreezeCotton Oxford Shirt,Clothing,1850,29,White,"menswear,casual,cotton",Tailored 100% cotton Oxford button-down shirt suitable for both office hours and weekends.
+P137,AirFlow Linen Kurta,Clothing,2400,17,Ivory,"ethnic,summer,linen",Breathable handloom linen kurta featuring minimalist wooden buttons and side slits.
+P138,AirFlow Linen Kurta,Clothing,2550,0,Teal,"ethnic,summer,linen",Breathable handloom linen kurta featuring minimalist wooden buttons and side slits.
+P139,FlexDenim Slim Jeans,Clothing,2900,36,Indigo,"denim,casual,stretch",Mid-rise slim-fit jeans crafted from stretch-infused cotton denim for unrestricted movement.
+P140,CloudKnit Oversized Hoodie,Clothing,2650,24,Heather Grey,"winter,streetwear,fleece",Heavyweight brushed-fleece pullover hoodie designed with a relaxed drop-shoulder silhouette.
+P141,FloralSilk Midi Dress,Clothing,4200,2,Coral,"womenswear,party,silk",Flowy printed midi dress with a cinched waist and soft pleated skirt for evening occasions.
+P142,CoreDry Athletic T-Shirt,Clothing,790,75,Forest Green,"activewear,gym,breathable",Moisture-wicking performance tee engineered to keep you cool during intense workouts.
+P143,NomadTech Laptop Backpack,Accessories,3800,28,Charcoal,"bag,travel,waterproof",Water-resistant commuter backpack with a padded 16-inch laptop sleeve and hidden pocket.
+P144,NomadTech Laptop Backpack,Accessories,3950,3,Navy Blue,"bag,travel,waterproof",Water-resistant commuter backpack with a padded 16-inch laptop sleeve and hidden pocket.
+P145,SlimFold Leather Wallet,Accessories,1500,48,Espresso,"wallet,leather,rfid",Minimalist bifold wallet made from full-grain leather with built-in RFID blocking protection.
+P146,SlimFold Leather Wallet,Accessories,1500,0,Black,"wallet,leather,rfid",Minimalist bifold wallet made from full-grain leather with built-in RFID blocking protection.
+P147,RetroShade Polarized Sunglasses,Accessories,1950,31,Tortoiseshell,"eyewear,summer,uv400",Acetate frame sunglasses fitted with polarized lenses that cut glare and block UV rays.
+P148,ClassicSteel Chronograph Watch,Accessories,11500,12,Silver,"watch,formal,stainless",Refined stainless-steel chronograph wristwatch with sapphire crystal glass and date display.
+P149,CanvasTote Everyday Bag,Accessories,550,68,Natural Beige,"bag,eco-friendly,casual",Durable heavy-duty cotton tote bag featuring reinforced straps and an inner zip pouch.
+P150,SilkWeave Reversible Scarf,Accessories,1250,1,Burgundy,"scarf,fashion,gift",Soft reversible silk-blend scarf that effortlessly complements both formal and casual attire.
