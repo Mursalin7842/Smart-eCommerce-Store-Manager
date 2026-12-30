@@ -1,4 +1,4 @@
-Product Csv File Prompt:
+# Product Csv File Prompt:
 
 Generate 50 fictional products for an online store as CSV with columns:
 product_id, name, category, price, stock_qty, color, tags, description.
@@ -9,7 +9,7 @@ Write a realistic one-sentence description for each. Include colour and price
 variants of similar items and varied tags. Put double quotes around any field
 containing commas. Output only the CSV, no commentary.
 
-Sales Csv File Prompt:
+# Sales Csv File Prompt:
 
 Generate fictional daily sales as CSV with columns: date, product_id, units_sold.
 Cover every day from 2026-11-30 to 2026-12-29 
